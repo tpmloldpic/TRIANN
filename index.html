@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>臺北車站</title>
+
+<style>
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"Noto Sans TC",sans-serif;
+  font-weight:300;      /* 內文維持細 */
+  background:#000;
+}
+
+/* 背景 */
+.hero{
+  position: relative;
+  min-height: 100vh;
+  padding: 24px 16px 44px;
+
+  background:
+    radial-gradient(1200px 800px at 20% 10%, rgba(255,255,255,.12), rgba(0,0,0,0) 60%),
+    linear-gradient(180deg, rgba(0,0,0,.22), rgba(0,0,0,.48)),
+    url("images/bg.jpg");
+
+  background-position:center;
+  background-size:cover;
+  background-repeat:no-repeat;
+}
+
+.hero-content{
+  position:relative;
+  max-width:900px;
+  margin:0 auto;
+  color:#fff;
+}
+
+/* 標題：白色 + 粗一點 */
+.hero-title{
+  text-align:center;
+  font-size:34px;
+  font-weight:600;
+  margin:8px 0 18px;
+  letter-spacing:.5px;
+  color:#fff;
+}
+
+/* ✅ YouTube 影片區：外觀跟你原本 video 一樣（圓角/陰影/滿寬） */
+.yt-box{
+  width:100%;
+  border-radius:16px;
+  overflow:hidden;
+  background:#000;
+  box-shadow:0 14px 40px rgba(0,0,0,.35);
+
+  /* 16:9 比例 */
+  position:relative;
+  padding-top:56.25%;
+}
+
+.yt-box iframe{
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  border:0;
+}
+
+/* 文字區：半透明玻璃感 */
+.hero-text{
+  margin-top:18px;
+  font-size:20px;
+  line-height:1.9;
+  padding:18px;
+  border-radius:16px;
+
+  background:rgba(0,0,0,.55);           /* 半透明 */
+  border:1px solid rgba(255,255,255,.16);
+  box-shadow:0 12px 40px rgba(0,0,0,.35);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+}
+
+/* 段落：統一不要粗 + 首行縮排 */
+.hero-text p{
+  text-indent:2em;
+  margin:12px 0;
+  font-weight:300;
+}
+
+@media(min-width:768px){
+  .hero-title{font-size:44px;}
+  .hero-text{font-size:22px;}
+}
+</style>
+</head>
+
+<body>
+
+<div class="hero">
+  <div class="hero-content">
+
+    <h2 class="hero-title">臺北車站</h2>
+
+    <!-- ✅ 把影片改成 YouTube 嵌入：只要換 VIDEO_ID_HERE -->
+    <div class="yt-box">
+  <iframe
+    src="https://www.youtube.com/embed/fYezxQuIdns"
+    title="臺北自來水源地"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowfullscreen>
+  </iframe>
+</div>
+
+    <div class="hero-text">
+      <p>臺北車站共有第四代，每一代地址和建築風格都不同。第一代車站於1891年設立，位於大稻埕河溝頭街附近，當時被稱為臺北火車碼頭，建築採歐式棚式風格。許多物產貿易因此而興起，大稻埕繼艋舺之後成為重要的貿易據點，使臺灣經濟重心北移。。</p>
+      <p>第二代車站位於今臺北車站西側正對館前路一帶，屬於日治時期臺北最早期的磚石造西洋風格建築，當時經費有限，採取縮小車站規模，將經費用於延長鐵道路線的政策。建築面積不過一百八十坪。</p>
+<p>第三代車站於第二代車站附近，因臺北車站流量在臺北博覽會期間出入人口大幅上升，車站於1938到1940年間改建，佔地面積擴充至一千兩百坪，站內設置許多像是郵局餐廳等內部設施，成為一座多功能的現代車站。</p>
+<p>第四代車站是我們現在的車站，1986年3月1日因為鐵路地下化工程，第三代臺北車站拆除，直到1989年由沈祖海、陳其寬、郭茂林等三位建築師共同設計完工。</p>
+    </div>
+
+
+  </div>
+</div>
+
+</body>
+</html>
